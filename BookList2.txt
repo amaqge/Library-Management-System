@@ -1,4 +1,4 @@
-Name: Harru Poter
+Name: Harry Poter
 ID: 1
 Floor: 2
 Year: 1997
